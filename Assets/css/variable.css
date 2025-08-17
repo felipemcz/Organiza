@@ -1,0 +1,73 @@
+:root {
+  /* CORES */
+
+  /* Cor Primária */
+  --verde-primary-color: #28a745;
+  --verde-dark-primary-color: #1b812b;
+  --verde-light-primary-color: #7ace88;
+  /* Cor Secundária */
+  --verde-secundary-color: #60c680;
+  --verde-dark-secundary-color: #377a52;
+  --verde-light-secundary-color: #89dbaa;
+  /* Branco */
+  --white-color: #faf8f5;
+  --white-dark-color: #ebe7e1;
+  --white-light-color: #f2efeb;
+  /* Preto */
+  --black-color: #1a1a1a;
+  --black-dark-color: #111111;
+  --black-light-color: #303030;
+  /* Gradientes */
+  --gradient-color: linear-gradient(215deg, #60c680 11.63%, #28a745 81.82%);
+  --white-gradient: linear-gradient(#FDFDFD 0%, #FDFDFD 100%);
+  /* FIM DAS CORES */
+}
+
+/* FONTES */
+
+/* UBUNTU */
+.u-h1 {
+  font-family: "Ubuntu";
+  font-size: 72px;
+  line-height: 120%;
+  font-weight: medium;
+}
+.u-h2 {
+  font-family: "Ubuntu";
+  font-size: 48px;
+  line-height: 110%;
+  font-weight: medium;
+}
+.u-h3 {
+  font-family: "Ubuntu";
+  font-size: 36px;
+  line-height: 120%;
+  font-weight: medium;
+}
+.u-h4 {
+  font-family: "Ubuntu";
+  font-size: 24px;
+  line-height: 120%;
+  font-weight: regular;
+  letter-spacing: 5%;
+}
+
+/* MUKTA */
+.m-h1 {
+  font-family: "Mukta";
+  font-size: 24px;
+  line-height: 140%;
+  font-weight: regular;
+}
+.m-h2 {
+  font-family: "Mukta";
+  font-size: 16px;
+  line-height: 150%;
+  font-weight: regular;
+}
+.m-h3 {
+  font-family: "Mukta";
+  font-size: 14px;
+  line-height: 150%;
+  font-weight: regular;
+}

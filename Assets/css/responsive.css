@@ -1,0 +1,136 @@
+@media (max-width: 1300px) {
+  
+}
+@media (max-width: 1000px) {
+  .contact-info {
+    flex-direction: column;
+  }
+}
+@media (max-width: 730px) {
+  .header--menu-item:not(:nth-child(4)) a::after {
+    display: none;
+  }
+  .header--menu {
+    justify-content: center;
+  }
+  .contact-info-form {
+   justify-content: center;
+  }
+}
+@media (max-width: 650px) {
+  header {
+    padding: 44px;
+  }
+  .price-plans {
+    gap: 48px;
+    flex: 1;
+  }
+  .section-price-bg {
+    margin-top: 118px;
+  }
+  .section-price-bg-container {
+    padding: 0px;
+    background: transparent;
+  }
+  .price-tittle {
+    align-self: self-start;
+  }
+  .price-tittle h2 {
+    color: var(--verde-primary-color);
+  }
+  .plan-register a, .plan-register-paid a {
+    font-size: 14px;
+    padding: 8px;
+  }
+}
+
+@media (max-width: 500px) {
+  .form-email {
+    padding: 8px 24px;
+  }
+}
+
+@media (max-width: 900px) {
+  .price-plans-paid {
+    order: -1;
+  }
+  header {
+    flex-direction: column;
+  }
+  .section-depoiments {
+    margin-top: 78px;
+  }
+  .section-contact {
+    margin-top: 126px;
+  }
+  main,
+  .section-depoiments,
+  .section-contact,
+  .section-price-bg {
+    padding: 0px 44px;
+  }
+  .price-plans-free-tittle h3, .price-plans-paid-tittle h3 {
+    font-size: 28px;
+  }
+  .main-container h1,
+  .organize-tittle h2,
+  .depoiments-intro h2,
+  .contact-info-text h2,
+  .price-tittle h2 {
+    font-size: 36px;
+    line-height: 120%;
+    font-weight: medium;
+    margin-top: 8px;
+  }
+  .main-container .main-bar {
+    width: 64px;
+    height: 10px;
+  }
+  .main-container p,
+  .contact-info-text p {
+    font-size: 20px;
+    line-height: 150%;
+    font-weight: regular;
+    margin-top: 16px;
+  }
+  .depoiments-intro h2::before {
+    font-size: 18px;
+  }
+  .footer-container {
+    gap: 44px;
+    flex-direction: column;
+  }
+  .footer-bar {
+    display: none;
+  }
+  .footer-details p::after {
+    margin: 16px 0px;
+    width: 100%;
+    height: 2px;
+    background: var(--black-light-color);
+    display: block;
+    content: "";
+    
+  }
+}
+@media (max-width: 1050px) {
+  .organize-ornament img {
+    display: none;
+  }
+  .section-organize {
+    margin-top: 86px;
+  }
+  .organize-container {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 450px) {
+  .price-plans-free-tittle, .price-plans-paid-tittle {
+    align-items: flex-start;
+    gap: 8px;
+    flex-direction: column;
+  }
+}
